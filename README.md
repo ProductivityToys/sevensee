@@ -4,6 +4,8 @@
 
 # SevenSee
 
+An in-camera extension and companion app for Sony A7C — across iOS, Android, and desktop.
+
 *May your old friend bring you joy again.*
 
 **`COMING SOON`** &nbsp;·&nbsp; [**sevensee.app**](https://sevensee.app)
@@ -34,4 +36,4 @@ Star or watch this repository for release updates, or follow **Productivity Toys
 
 ---
 
-<sub>SevenSee is an independent third-party project and is not affiliated with, endorsed by, or sponsored by any camera manufacturer.</sub>
+<sub>SevenSee is an independent third-party project and is not affiliated with, endorsed by, or sponsored by Sony Corporation. Sony, Alpha, and ILCE-7C are trademarks of Sony Group Corporation.</sub>
