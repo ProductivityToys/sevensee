@@ -28,7 +28,8 @@ An in-camera extension and companion app for Sony A7C — across iOS, Android, a
 
 Star or watch this repository for release updates, or follow **Productivity Toys** on:
 
-- Website: [sevensee.app](https://sevensee.app)
+- Studio: [productivitytoys.com](https://productivitytoys.com)
+- SevenSee: [sevensee.app](https://sevensee.app)
 - X: [@prodxtoys](https://x.com/prodxtoys)
 - YouTube: [@productivity_toys](https://www.youtube.com/@productivity_toys)
 - Bilibili: [space.bilibili.com/543553294](https://space.bilibili.com/543553294)
