@@ -8,7 +8,7 @@ An in-camera extension and companion app for Sony A7C — across iOS, Android, a
 
 *May your old friend bring you joy again.*
 
-**`COMING SOON`** &nbsp;·&nbsp; [**sevensee.app**](https://sevensee.app)
+**`COMING SOON`** &nbsp;·&nbsp; [**sevensee.app**](https://sevensee.app) &nbsp;·&nbsp; [**Join Beta on Discord**](https://discord.gg/xu6RSN6WX4)
 
 </div>
 
@@ -24,12 +24,19 @@ An in-camera extension and companion app for Sony A7C — across iOS, Android, a
 
 ---
 
+### Beta Testing & Community
+
+Want early builds, testing discussions, or to share feedback? Join our Discord server:
+
+- **Discord**: [discord.gg/xu6RSN6WX4](https://discord.gg/xu6RSN6WX4)
+
 ### Follow the Journey
 
 Star or watch this repository for release updates, or follow **Productivity Toys** on:
 
 - Studio: [productivitytoys.com](https://productivitytoys.com)
 - SevenSee: [sevensee.app](https://sevensee.app)
+- Discord: [discord.gg/xu6RSN6WX4](https://discord.gg/xu6RSN6WX4)
 - X: [@prodxtoys](https://x.com/prodxtoys)
 - YouTube: [@productivity_toys](https://www.youtube.com/@productivity_toys)
 - Bilibili: [space.bilibili.com/543553294](https://space.bilibili.com/543553294)
