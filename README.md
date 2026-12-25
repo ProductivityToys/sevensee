@@ -8,7 +8,7 @@ An in-camera extension and companion app for Sony A7C — across iOS, Android, a
 
 *May your old friend bring you joy again.*
 
-**`COMING SOON`** &nbsp;·&nbsp; [**sevensee.app**](https://sevensee.app) &nbsp;·&nbsp; [**Join Beta on Discord**](https://discord.gg/xu6RSN6WX4)
+**`PUBLIC BETA 0.6.0`** &nbsp;·&nbsp; [**sevensee.app**](https://sevensee.app) &nbsp;·&nbsp; [**Releases**](https://github.com/ProductivityToys/sevensee/releases) &nbsp;·&nbsp; [**Install Guide**](https://sevensee.app/install/) &nbsp;·&nbsp; [**Discord**](https://discord.gg/xu6RSN6WX4)
 
 </div>
 
@@ -24,11 +24,19 @@ An in-camera extension and companion app for Sony A7C — across iOS, Android, a
 
 ---
 
-### Beta Testing & Community
+### Download Public Beta (0.6.0)
 
-Want early builds, testing discussions, or to share feedback? Join our Discord server:
+- **Website (with China mirror)**: [sevensee.app](https://sevensee.app) · [中文镜像 cn.sevensee.app](https://cn.sevensee.app/zh/)
+- **iOS / iPadOS (TestFlight)**: [Join Website Public Beta](https://testflight.apple.com/join/qArdKKKR)
+- **Android APK & Desktop Installers (macOS / Windows)**: [GitHub Releases](https://github.com/ProductivityToys/sevensee/releases)
+- **Install Guide (Video & Text)**: [sevensee.app/install](https://sevensee.app/install/) · [中文安装教程](https://sevensee.app/zh/install/)
+- **Feedback & Bug Reports (no login required)**: [sevensee.app/feedback](https://sevensee.app/feedback) · [Discord](https://discord.gg/xu6RSN6WX4)
 
-- **Discord**: [discord.gg/xu6RSN6WX4](https://discord.gg/xu6RSN6WX4)
+### Contributors & Acknowledgements
+
+Thank you to everyone contributing feedback, testing, and support to SevenSee:
+
+- [@SummerMrX](https://github.com/SummerMrX) (夏天)
 
 ### Follow the Journey
 
